@@ -8,7 +8,7 @@ terraform {
 
 
   backend "remote" {
-    organization = "josecitoCompany"
+    organization = "FelipeCompany"
 
     workspaces {
       name = "terragit"
